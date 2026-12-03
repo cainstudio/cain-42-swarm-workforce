@@ -1,0 +1,38 @@
+{
+ "checkpoint_chain_ok": true,
+ "coordinator_restart_sees_state": {
+  "by_state": {
+   "DONE": 6
+  },
+  "checkpoints": {
+   "chain_ok": true,
+   "checkpoints": 0,
+   "head": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mission_id": "M-recovery"
+  },
+  "dead_letters": 0,
+  "duplicate_effects": 0,
+  "effects": 6,
+  "events": 25,
+  "mission_id": "M-recovery",
+  "tasks": 6,
+  "unique_effects": 6
+ },
+ "duplicate_effects": 0,
+ "evidence_class": "LOCAL",
+ "host_restart": "NOT RUN \u2014 no host reboot was performed in E81",
+ "killed_pid": 3742682,
+ "late_commit_status": "STALE",
+ "lease_recovered": 1,
+ "note": "process termination and restart on one host; not a host reboot",
+ "ok": true,
+ "process_killed": true,
+ "replacement": {
+  "done": 6,
+  "duplicate": 0,
+  "failed": 0,
+  "stale": 0
+ },
+ "schema": "cain2027.e81.recovery_drill.v1",
+ "utc": 1794823463.040827
+}

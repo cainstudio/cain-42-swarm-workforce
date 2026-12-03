@@ -1,0 +1,50 @@
+[
+ {
+  "fencing": 1,
+  "idem": "M-reference-1:t01-mathematics",
+  "task_id": "t01-mathematics",
+  "utc": 1794824814.876332,
+  "value": "{\"agent\": \"sp-mathematics-analyst\", \"answer\": \"571\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is 47 times 13?\"}",
+  "worker": "mission-worker"
+ },
+ {
+  "fencing": 2,
+  "idem": "M-reference-1:t02-software_engineering",
+  "task_id": "t02-software_engineering",
+  "utc": 1794824815.901285,
+  "value": "{\"agent\": \"sp-software_engineering-analyst\", \"answer\": \"3\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"In Python what does 7 // 2 give?\"}",
+  "worker": "mission-worker"
+ },
+ {
+  "fencing": 3,
+  "idem": "M-reference-1:t03-statistical_analysis",
+  "task_id": "t03-statistical_analysis",
+  "utc": 1794824816.74938,
+  "value": "{\"agent\": \"sp-statistical_analysis-analyst\", \"answer\": \"5\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the mean of 4, 8, 6?\"}",
+  "worker": "mission-worker"
+ },
+ {
+  "fencing": 4,
+  "idem": "M-reference-1:t04-cybersecurity",
+  "task_id": "t04-cybersecurity",
+  "utc": 1794824818.422733,
+  "value": "{\"agent\": \"sp-cybersecurity-analyst\", \"answer\": \"No.\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"A claim says 3 + 3 = 7. Is that correct? Reply yes or no.\"}",
+  "worker": "mission-worker"
+ },
+ {
+  "fencing": 5,
+  "idem": "M-reference-1:t05-data_science",
+  "task_id": "t05-data_science",
+  "utc": 1794824819.491711,
+  "value": "{\"agent\": \"sp-data_science-analyst\", \"answer\": \"6\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the median of 3, 9, 9?\"}",
+  "worker": "mission-worker"
+ },
+ {
+  "fencing": 6,
+  "idem": "M-reference-1:t06-technical_writing",
+  "task_id": "t06-technical_writing",
+  "utc": 1794824820.579748,
+  "value": "{\"agent\": \"sp-technical_writing-analyst\", \"answer\": \"12\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"How many words are in: govern every action with evidence?\"}",
+  "worker": "mission-worker"
+ }
+]

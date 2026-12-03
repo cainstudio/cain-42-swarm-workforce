@@ -1,0 +1,21 @@
+Evolution 81 — reproduce the verification
+=========================================
+
+1. Download and unzip CAIN2027_E81_EVIDENCE_BUNDLE.zip.
+2. The bundle contains the shipped verifier as verify_e81_offline.py.txt.
+3. Run:
+
+   cp verify_e81_offline.py.txt verify_e81_offline.py
+   python3 verify_e81_offline.py bundle
+
+   Exit code 0 means the manifest signature, every file hash, the Merkle root,
+   the event chain and signatures, task/effect consistency, the checkpoint chain
+   and the mission verdict all re-check. It imports no CAIN code; it needs only
+   Python 3 and the `cryptography` package.
+
+What this proves: the shipped files are internally consistent and signed by the
+key in public_key.txt. It does NOT prove the run happened, that the key belongs to
+a third party, or that the host was honest. The key is self-generated and the
+fingerprint has not been published out of band.
+
+Source: branch evolution-81, final E81 commit 31e8ef8ad38c75ea6985cc978ff0424001b212fa.

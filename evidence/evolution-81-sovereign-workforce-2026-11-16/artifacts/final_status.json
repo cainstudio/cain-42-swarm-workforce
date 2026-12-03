@@ -1,0 +1,30 @@
+{
+ "acceptance_counts": {
+  "BLOCKED": 2,
+  "PARTIAL": 10,
+  "PASS": 28
+ },
+ "baseline_e80": "cab2fa162",
+ "branch": "evolution-81",
+ "decision": "NOT RELEASED",
+ "head": "31e8ef8ad38c75ea6985cc978ff0424001b212fa",
+ "parent": "cab2fa162ae33beb29ecacad7789acbe40dd9c54",
+ "production_changed": false,
+ "schema": "cain2027.e81.final_status.v1",
+ "superseded_by_takeover_review": {
+  "acceptance_counts": {
+   "BLOCKED": 2,
+   "FAIL": 0,
+   "PARTIAL": 12,
+   "PASS": 26
+  },
+  "note": "the fields above are Session A's state at 31e8ef8ad and are kept as written",
+  "review": "artifacts/e81/takeover_review.json",
+  "status_changes": [
+   "G23 PASS->PARTIAL",
+   "G30 PASS->PARTIAL"
+  ],
+  "utc": "2026-11-16"
+ },
+ "tests_passed": 90
+}

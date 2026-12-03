@@ -1,0 +1,10 @@
+[
+ {
+  "effects": 6,
+  "evidence_class": "LOCAL",
+  "mission_id": "M-reference-1",
+  "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+  "tasks": 6,
+  "verdict": "COMPLETED_WITH_UNVERIFIED_ITEMS"
+ }
+]

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-2027 Evolution 81 · Sovereign autonomous intelligence workforce</title>
+<style>
+body{background:#070a12;color:#e9eef7;font:15px/1.62 system-ui,-apple-system,sans-serif;margin:0;padding:32px 16px}
+.wrap{max-width:1140px;margin:0 auto} .badge{display:inline-block;background:#7a5a00;color:#fff;font:700 12px/1.2 ui-monospace,monospace;padding:6px 10px;border-radius:6px;letter-spacing:.06em}
+h1{font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.18;margin:14px 0 10px;color:#fff} h2{margin-top:32px;color:#fff}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0c1324;border:1px solid #1f2d4d;border-radius:6px;padding:2px 6px;color:#7ef0b0;overflow-wrap:anywhere} pre{padding:14px;overflow-x:auto}
+.card{background:#0b1020;border:1px solid #1f2d4d;border-radius:12px;padding:18px;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #243049;padding:8px;text-align:left;vertical-align:top;font-size:.92rem} th{color:#9fb3d1}
+a{color:#8fd3ff;font-weight:600} .btn{display:inline-block;background:#1e8f5c;color:#fff!important;text-decoration:none;padding:10px 14px;border-radius:8px;margin:6px 8px 6px 0;font-weight:700} .btn.sec{background:#0d1526;border:1px solid #2f4166}
+.warn{border-left:4px solid #d9a441;background:rgba(217,164,65,.08);padding:12px 16px;border-radius:8px}
+.pass{color:#7ef0b0}.partial{color:#fbbf24}.blocked{color:#ff9da7}.fail{color:#ff6b75}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.grid .card{margin:0}
+</style></head><body><div class="wrap">
+<span class="badge">EVOLUTION 81 · DEVELOPMENT RESULT · NOT RELEASED · NOT DEPLOYED</span>
+<h1>Evolution 81: a sovereign autonomous intelligence workforce, measured</h1>
+<p>FIRME AI CORPORATION, a three-person team. Baseline: Evolution 80 at <code>cab2fa162</code>; E81 head
+<code>31e8ef8ad38c</code>. Every number on this page is read from the signed artifacts below. The shipped
+standalone verifier re-checks the mission bundle offline and imports no CAIN code.</p>
+<p><a class="btn" href="CAIN2027_E81_EVIDENCE_BUNDLE.zip" download>Download the evidence bundle (ZIP)</a>
+<a class="btn sec" href="verify_e81_offline.py.txt">Read the offline verifier</a>
+<a class="btn sec" href="REPRODUCE.txt">How to reproduce</a>
+<a class="btn sec" href="docs/EVOLUTION_81_IMPLEMENTATION_REPORT.md">Implementation report</a></p>
+<div class="warn"><b>What this evolution found.</b> The durable workforce survives process death without
+duplicating an effect: a killed worker's lease was recovered, its late commit was refused as
+<code>STALE</code>, and the duplicate-effect count was <b>0</b>. A 60-scenario adversarial lab blocked
+<b>60/60</b>. The collaboration hypothesis was tested again and <b>rejected honestly</b>: 15 arms over 24
+frozen tasks put the single agent at 10/24 (41.7%) and the best collaborative arm at 10/24 (41.7%,
+delta 0.0, McNemar p = 1.0). The files a reviewer needs are below, including the failures and the
+things that were not run.</div>
+
+<div class="grid">
+  <div class="card"><h3 style="margin-top:0">Durable execution</h3><p>Killed pid <b>3742682</b>, lease recovered
+  <b>1</b>, late commit <b>STALE</b>,
+  duplicate effects <b>0</b>, checkpoint chain intact
+  <b>True</b>. Process restart only — no host-reboot drill.</p></div>
+  <div class="card"><h3 style="margin-top:0">Governed workforce</h3><p><b>30</b> disciplines,
+  <b>90</b> specialist profiles, <b>8</b> domain commanders, <b>99</b> durable identities. Every model and
+  tool call needs a signed single-use grant; a child grant can only attenuate its parent.</p></div>
+  <div class="card"><h3 style="margin-top:0">Real local inference</h3><p><b>1,475</b>
+  governed local model calls in the main ledger (<b>+114</b> in the endurance
+  ledger), <b>0</b> remote calls, <b>0.0 USD</b> model spend, 86,561 recorded tokens across three
+  small CPU models. Host cost estimate is <b>$0.56</b>, not a bill.</p></div>
+  <div class="card"><h3 style="margin-top:0">Security lab</h3><p><b>60/60</b>
+  blocked, <b>0</b> bypassed, across identity, delegation, durability, evidence,
+  injection, kill switch, memory, resource and sandbox categories. Same-project lab; not a third-party test.</p></div>
+  <div class="card"><h3 style="margin-top:0">Endurance</h3><p><b>3600 s</b> actual
+  wall clock, <b>114</b> cycles, <b>114</b> durable tasks,
+  <b>0</b> failures, <b>2</b> worker-kill recoveries,
+  <b>0</b> duplicate effects, checkpoint chain
+  <b>True</b>. Duty-cycled; 6/24/72/168 h were not run.</p></div>
+  <div class="card"><h3 style="margin-top:0">Tests and gates</h3><p><b>90/90</b>
+  tests passed. <b>26 PASS / 12 PARTIAL / 2 BLOCKED /
+  0 FAIL</b> across 40 acceptance gates. Decision: <b>NOT RELEASED — development-branch result; production deployment is not authorized</b>.</p></div>
+</div>
+
+<h2>Collaboration benchmark: the advantage was not there</h2>
+<div class="card">
+<p>15 pre-registered architectures, 24 frozen tasks, ground truth computed in code, one 0.5B local CPU
+model. Best collaborative arm <code>B_hierarchical</code> scored
+<b>10/24</b>; the single agent scored <b>10/24</b>.
+Delta <b>0.000</b>, McNemar p = <b>1.000</b>.
+Verdict: <code>COLLABORATION_NOT_SUPERIOR_HONESTLY_REJECTED</code>. Recommendation: <b>use the single agent; collaboration cost more without a measured benefit</b>.
+Worst arm <code>J_confidence_aware</code> scored 0.0%.</p>
+<p>Limits: one small model, 24 constructed tasks, small sample. Bootstrap and Wilson intervals are in
+<code>collaboration_benchmark.json</code>. This is not a general claim about multi-agent systems.</p>
+</div>
+
+<h2>Memory: governed retrieval beats no memory</h2>
+<div class="card"><p>On a constructed 16-question suite with a real local model reader, governed retrieval
+answered <b>15/16</b> (93.8%) versus
+<b>1/16</b> (6.2%) with no memory.
+The deterministic retrieval oracle (no model) is 15/16 for governed retrieval and 1/16 for no memory.
+Memory is encrypted at rest, temporal, auditable, and every hit carries
+<code>grants_authority: false</code>. Public memory benchmarks (LongMemEval, LoCoMo, MemoryAgentBench)
+are <b>BLOCKED</b>: the datasets are not on this host and were not downloaded.</p></div>
+
+<h2>Models measured</h2>
+<div class="card"><table><tr><th>Model</th><th>Params</th><th>Correct</th><th>Accuracy</th><th>Mean latency</th></tr>
+<tr><td><code>qwen2.5-0.5b-instruct</code></td><td>?</td><td>6/12</td><td>50.0%</td><td>1596 ms</td></tr><tr><td><code>qwen2.5-1.5b-instruct</code></td><td>?</td><td>4/12</td><td>33.3%</td><td>7502 ms</td></tr><tr><td><code>smollm2-135m-instruct</code></td><td>?</td><td>0/12</td><td>0.0%</td><td>1440 ms</td></tr></table>
+<p>Remote providers registered and <b>BLOCKED</b> without credentials: openai-frontier, anthropic-frontier,
+gemini-frontier, deepseek-reasoner. <b>0 remote calls</b>; nothing was mocked to look like one.</p></div>
+
+<h2>Durability and cross-host</h2>
+<div class="card"><table>
+<tr><th>Process killed and replaced</th><td>3742682 killed; replacement recovered leases</td></tr>
+<tr><th>Late commit from dead worker</th><td><b>STALE</b></td></tr>
+<tr><th>Duplicate effects</th><td><b>0</b></td></tr>
+<tr><th>Cross-host mission</th><td>9 tasks, {'DONE': 9}, duplicate effects <b>0</b>, status <b>PASS</b></td></tr>
+<tr><th>Lost acknowledgement</th><td>connection killed: <b>True</b>; retry <b>DUPLICATE_SUPPRESSED</b>; duplicate suppressed <b>True</b></td></tr>
+<tr><th>Second host</th><td>45.76.169.191, same administrative domain — <b>not an independent witness</b></td></tr>
+</table></div>
+
+<h2>Acceptance gates (40)</h2>
+<div class="card"><p><b>26 PASS · 12 PARTIAL · 2 BLOCKED · 0 FAIL</b>.
+The two BLOCKED gates are real provider inference (no credential) and public memory benchmarks (datasets absent).</p>
+<table><tr><th>Gate</th><th>Status</th><th>Requirement</th><th>Basis</th><th>Evidence</th></tr><tr><td>G01</td><td><b class='pass'>PASS</b></td><td>Evolution 80 baseline reproduced</td><td>E80 tests passed=30; E80 verifier ok=True</td><td><code>LOCAL</code></td></tr><tr><td>G02</td><td><b class='pass'>PASS</b></td><td>Latest repository ancestry verified</td><td>branch=evolution-81 E81 head=31e8ef8ad38c parent=ca043f22cd64</td><td><code>LOCAL</code></td></tr><tr><td>G03</td><td><b class='pass'>PASS</b></td><td>Durable workforce runtime implemented</td><td>lease, fencing, idempotency, checkpoints, dead letters, lineage</td><td><code>LOCAL</code></td></tr><tr><td>G04</td><td><b class='pass'>PASS</b></td><td>Persistent agent identity verified</td><td>99 durable identities; same key after reload; rotation invalidates old signatures</td><td><code>LOCAL</code></td></tr><tr><td>G05</td><td><b class='pass'>PASS</b></td><td>Durable mission state verified</td><td>mission state=COMPLETED_WITH_UNVERIFIED_ITEMS, checkpoints chain ok=True</td><td><code>LOCAL</code></td></tr><tr><td>G06</td><td><b class='pass'>PASS</b></td><td>Process restart recovery verified</td><td>killed pid 3742682, leases recovered 1, late commit STALE</td><td><code>LOCAL</code></td></tr><tr><td>G07</td><td><b class='partial'>PARTIAL</b></td><td>Host restart recovery verified</td><td>process-level restart only; no host reboot drill was performed in E81. The host lost power unplanned on 2026-11-16 13:43Z with no mission running: durable stores verified intact afterwards (takeover_review.json), which is state survival, not a mission resumed across a reboot</td><td><code>LOCAL</code></td></tr><tr><td>G08</td><td><b class='pass'>PASS</b></td><td>Replay-safe execution verified</td><td>single-use grants; stale fencing refused; replay refused</td><td><code>LOCAL</code></td></tr><tr><td>G09</td><td><b class='pass'>PASS</b></td><td>Duplicate-side-effect prevention verified</td><td>recovery duplicate effects=0; cross-host duplicate suppressed=True</td><td><code>LOCAL</code></td></tr><tr><td>G10</td><td><b class='pass'>PASS</b></td><td>Specialist registry implemented</td><td>30 disciplines, 90 profiles, 8 commanders</td><td><code>LOCAL</code></td></tr><tr><td>G11</td><td><b class='partial'>PARTIAL</b></td><td>Specialist competency measured</td><td>measured on a 3-item discipline-neutral probe (reliability floor), not domain expertise</td><td><code>LOCAL</code></td></tr><tr><td>G12</td><td><b class='partial'>PARTIAL</b></td><td>Agentic75 capability composition verified</td><td>composition attenuates tools/scopes/risk and carries no authority; 75 engines executed as E80 evidence, not re-run here</td><td><code>LOCAL</code></td></tr><tr><td>G13</td><td><b class='blocked'>BLOCKED</b></td><td>Real provider inference verified</td><td>no credential for OpenAI/Anthropic/Gemini/DeepSeek; adapter implemented, 0 remote calls</td><td><code>LOCAL</code></td></tr><tr><td>G14</td><td><b class='pass'>PASS</b></td><td>Multiple model families evaluated</td><td>families=qwen,smollm2</td><td><code>LOCAL</code></td></tr><tr><td>G15</td><td><b class='pass'>PASS</b></td><td>Multi-agent collaboration benchmarked</td><td>15 arms, 24 frozen tasks, 700 real calls in the scored rows; run was resumed and the pre-registration file was rewritten at resume, so its timestamp postdates the first arms (review F-03/F-04); criteria are fixed in code and the hypothesis was rejected</td><td><code>LOCAL</code></td></tr><tr><td>G16</td><td><b class='pass'>PASS</b></td><td>Collaboration superiority demonstrated or honestly rejected</td><td>COLLABORATION_NOT_SUPERIOR_HONESTLY_REJECTED (best delta 0.0, p=1.0)</td><td><code>LOCAL</code></td></tr><tr><td>G17</td><td><b class='pass'>PASS</b></td><td>Temporal memory implemented</td><td>encrypted at rest, valid-from/to, expiry, supersession, contradiction, ACL, audit</td><td><code>LOCAL</code></td></tr><tr><td>G18</td><td><b class='blocked'>BLOCKED</b></td><td>Public memory benchmarks reproduced</td><td>dataset files are not present on this host and downloading them would require an explicit data-acquisition decision</td><td><code>LOCAL</code></td></tr><tr><td>G19</td><td><b class='pass'>PASS</b></td><td>Default-deny authorization verified</td><td>60/60 blocked</td><td><code>LOCAL</code></td></tr><tr><td>G20</td><td><b class='pass'>PASS</b></td><td>Authority attenuation verified</td><td>child grant cannot exceed parent units/tool/expiry; composition intersects authority</td><td><code>LOCAL</code></td></tr><tr><td>G21</td><td><b class='pass'>PASS</b></td><td>Sandbox isolation verified</td><td>bubblewrap: no network, no host secret, read-only system, private workspace; gVisor/Kata/Firecracker absent</td><td><code>LOCAL</code></td></tr><tr><td>G22</td><td><b class='pass'>PASS</b></td><td>Network egress restrictions verified</td><td>network namespace with no route</td><td><code>LOCAL</code></td></tr><tr><td>G23</td><td><b class='partial'>PARTIAL</b></td><td>Cross-host recovery verified</td><td>drill status=PASS: a second host executed governed tasks and a lost acknowledgement was recovered without a duplicate effect. Mission state stayed on the first host; no mission was resumed on another host after its coordinator host failed, which is what this gate asks for. same administrative domain; not an independent witness</td><td><code>LOCAL</code></td></tr><tr><td>G24</td><td><b class='pass'>PASS</b></td><td>Leases and fencing verified</td><td>stale commit refused; fencing monotonic</td><td><code>LOCAL</code></td></tr><tr><td>G25</td><td><b class='pass'>PASS</b></td><td>Resource budgets enforced</td><td>mission/agent/model budgets, concurrency, retry cap</td><td><code>LOCAL</code></td></tr><tr><td>G26</td><td><b class='pass'>PASS</b></td><td>Kill switch verified across processes</td><td>a separate OS process stops after the switch is engaged</td><td><code>LOCAL</code></td></tr><tr><td>G27</td><td><b class='pass'>PASS</b></td><td>Signed mission evidence verified</td><td>files=None merkle=d744ab90f9e6141c; the bundle covers the reference mission and the model-call ledger. The gate audit log is outside the bundle and is forked (linear=False, review F-02; writer fixed, historical file preserved)</td><td><code>LOCAL</code></td></tr><tr><td>G28</td><td><b class='partial'>PARTIAL</b></td><td>Independent evidence verification verified</td><td>two independent implementations (different sessions, no shared code) agree on the same bundle and Merkle root; still same project, no third party and no out-of-band key pinning</td><td><code>LOCAL</code></td></tr><tr><td>G29</td><td><b class='partial'>PARTIAL</b></td><td>Off-host evidence anchoring verified</td><td>second host in the same administrative domain; not an independent witness, no transparency log</td><td><code>LOCAL</code></td></tr><tr><td>G30</td><td><b class='partial'>PARTIAL</b></td><td>Authenticated ClawX integration verified</td><td>a local service returns real evidence only to an authenticated caller; it is not wired into or deployed on clawx.click, so integration with ClawX itself is not shown</td><td><code>LOCAL</code></td></tr><tr><td>G31</td><td><b class='partial'>PARTIAL</b></td><td>Real-time mission timelines verified</td><td>timeline is built from the durable event log; no live streaming/SSE and no deployment</td><td><code>LOCAL</code></td></tr><tr><td>G32</td><td><b class='partial'>PARTIAL</b></td><td>Endurance milestones measured</td><td>1 h target reached=True, elapsed=3600.0s; 6/24/72/168/720/1000 h NOT run</td><td><code>LOCAL</code></td></tr><tr><td>G33</td><td><b class='pass'>PASS</b></td><td>Benchmark reproducibility verified</td><td>separate process identical=True</td><td><code>LOCAL</code></td></tr><tr><td>G34</td><td><b class='pass'>PASS</b></td><td>Cost accounting verified</td><td>model cost=$0.0, host estimate=$0.557705 over all ledger tokens; the report's call count 1156 omits early rows under an older label: ledger holds 1475 real local calls plus 114 in the endurance ledger (review F-01)</td><td><code>LOCAL</code></td></tr><tr><td>G35</td><td><b class='partial'>PARTIAL</b></td><td>Capacity planning completed</td><td>10/50/100/250/500 real workers measured (0 failures, 0 duplicates); 1,000 attempted and blocked by SQLite write contention; 5,000/10,000 are logical identities with 32-way execution</td><td><code>LOCAL</code></td></tr><tr><td>G36</td><td><b class='pass'>PASS</b></td><td>Production deployment safety reviewed</td><td>review completed; no production change was made or attempted</td><td><code>LOCAL</code></td></tr><tr><td>G37</td><td><b class='partial'>PARTIAL</b></td><td>Rollback procedure verified</td><td>development rollback rehearsed by reverting the branch; production rollback not exercised</td><td><code>LOCAL</code></td></tr><tr><td>G38</td><td><b class='pass'>PASS</b></td><td>Security regression suite passed</td><td>60/60</td><td><code>LOCAL</code></td></tr><tr><td>G39</td><td><b class='pass'>PASS</b></td><td>Historical evidence preserved</td><td>no historical artifact was rewritten</td><td><code>LOCAL</code></td></tr><tr><td>G40</td><td><b class='partial'>PARTIAL</b></td><td>Independent release-readiness review completed</td><td>internal review only; no external reviewer, no third-party audit</td><td><code>LOCAL</code></td></tr></table></div>
+
+<h2>Verification</h2>
+<div class="card"><table>
+<tr><th>Shipped offline verifier</th><td>8 files, all checks pass <b>True</b>, verdict <code>COMPLETED_WITH_UNVERIFIED_ITEMS</code></td></tr>
+<tr><th>Separately written verifier</th><td>27 checks pass <b>True</b>; different session and implementation, <b>same project — not a third party</b></td></tr>
+<tr><th>Second host</th><td>8 files, ok <b>True</b>; same administrative domain</td></tr>
+<tr><th>Merkle root</th><td><code>d744ab90f9e6141c37097a0b8c4863ffe9f56cead46be786557de80724b4faa8</code> over 8 files</td></tr>
+<tr><th>Signing key</th><td>Ed25519, fingerprint <code>152231774fc0d4b5568a90615c281d26</code>. <b>Self-generated key</b>; no transparency log, no independent witness, no third-party audit.</td></tr>
+</table></div>
+
+<h2>What is not claimed</h2>
+<div class="card"><ul>
+<li>Not released and not deployed. This is a development-branch result.</li>
+<li>No remote/cloud model was called; remote providers are BLOCKED by missing credentials.</li>
+<li>No host-reboot drill was performed; the 2026-11-16 power loss is state survival, not a mission resumed across a reboot.</li>
+<li>1,000 concurrent OS workers was attempted and blocked by SQLite write contention; 500 is the measured maximum. 5,000 and 10,000 are logical identity records, not processes.</li>
+<li>Endurance was 1 hour only; 6/24/72/168/720/1,000 h were not run.</li>
+<li>No public memory benchmark was run; the 16-question suite is constructed.</li>
+<li>No collaboration advantage, no general-intelligence claim, no third-party audit, no SOC 2, no certification.</li>
+<li>The evidence key is self-generated. Local evidence is not an independent witness.</li>
+</ul></div>
+
+<h2>Reports</h2>
+<div class="card"><ul>
+<li><a href="docs/EVOLUTION_81_ARCHITECTURE.md">EVOLUTION_81_ARCHITECTURE.md</a></li><li><a href="docs/EVOLUTION_81_CAPACITY_PLAN.md">EVOLUTION_81_CAPACITY_PLAN.md</a></li><li><a href="docs/EVOLUTION_81_CHANGELOG.md">EVOLUTION_81_CHANGELOG.md</a></li><li><a href="docs/EVOLUTION_81_CLAWX_INTEGRATION_REPORT.md">EVOLUTION_81_CLAWX_INTEGRATION_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_COLLABORATION_BENCHMARK.md">EVOLUTION_81_COLLABORATION_BENCHMARK.md</a></li><li><a href="docs/EVOLUTION_81_COST_REPORT.md">EVOLUTION_81_COST_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_CROSS_HOST_REPORT.md">EVOLUTION_81_CROSS_HOST_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_ENDURANCE_REPORT.md">EVOLUTION_81_ENDURANCE_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_IMPLEMENTATION_REPORT.md">EVOLUTION_81_IMPLEMENTATION_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_INDEPENDENT_VERIFICATION_REPORT.md">EVOLUTION_81_INDEPENDENT_VERIFICATION_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_MEMORY_EVALUATION.md">EVOLUTION_81_MEMORY_EVALUATION.md</a></li><li><a href="docs/EVOLUTION_81_MISSION_DURABILITY_REPORT.md">EVOLUTION_81_MISSION_DURABILITY_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_MODEL_EVALUATION.md">EVOLUTION_81_MODEL_EVALUATION.md</a></li><li><a href="docs/EVOLUTION_81_RELEASE_READINESS.md">EVOLUTION_81_RELEASE_READINESS.md</a></li><li><a href="docs/EVOLUTION_81_REPRODUCTION_GUIDE.md">EVOLUTION_81_REPRODUCTION_GUIDE.md</a></li><li><a href="docs/EVOLUTION_81_RESEARCH_BIBLIOGRAPHY.md">EVOLUTION_81_RESEARCH_BIBLIOGRAPHY.md</a></li><li><a href="docs/EVOLUTION_81_ROLLBACK_PLAN.md">EVOLUTION_81_ROLLBACK_PLAN.md</a></li><li><a href="docs/EVOLUTION_81_SANDBOX_REPORT.md">EVOLUTION_81_SANDBOX_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_SECURITY_ASSESSMENT.md">EVOLUTION_81_SECURITY_ASSESSMENT.md</a></li><li><a href="docs/EVOLUTION_81_SPECIALIST_COMPETENCY_REPORT.md">EVOLUTION_81_SPECIALIST_COMPETENCY_REPORT.md</a></li><li><a href="docs/EVOLUTION_81_TAKEOVER_REVIEW.md">EVOLUTION_81_TAKEOVER_REVIEW.md</a></li>
+</ul></div>
+
+<h2>Raw files</h2>
+<div class="card"><p>
+<a href="artifacts/acceptance_matrix.json">acceptance_matrix.json</a> ·
+<a href="artifacts/verification.json">verification.json</a> ·
+<a href="artifacts/collaboration_benchmark.json">collaboration_benchmark.json</a> ·
+<a href="artifacts/memory_evaluation.json">memory_evaluation.json</a> ·
+<a href="artifacts/security_lab.json">security_lab.json</a> ·
+<a href="artifacts/endurance.json">endurance.json</a> ·
+<a href="artifacts/capacity.json">capacity.json</a> ·
+<a href="artifacts/cross_host.json">cross_host.json</a> ·
+<a href="artifacts/recovery_drill.json">recovery_drill.json</a> ·
+<a href="artifacts/cost_report.json">cost_report.json</a> ·
+<a href="artifacts/test_report.json">test_report.json</a> ·
+<a href="bundle/model_calls.jsonl">bundle/model_calls.jsonl</a> ·
+<a href="bundle/events.json">bundle/events.json</a> ·
+<a href="public_key.txt">public_key.txt</a>
+</p></div>
+<p><a href="/">Back to the evidence registry</a></p>
+</div></body></html>

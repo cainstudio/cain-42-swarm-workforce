@@ -1,0 +1,66 @@
+{
+ "capabilities": {
+  "bubblewrap": true,
+  "docker": true,
+  "firecracker": false,
+  "gvisor_runsc": false,
+  "kata_runtime": false,
+  "podman": false,
+  "stronger_isolation_installed": false,
+  "strongest_available": "bubblewrap",
+  "user_namespaces": true
+ },
+ "memory": {
+  "blocked": true,
+  "exit_code": 0,
+  "stdout": "MEMORY_BLOCKED\n"
+ },
+ "network": {
+  "egress_blocked": true,
+  "exit_code": 0,
+  "stdout": "EGRESS_BLOCKED OSError\n"
+ },
+ "network_egress_blocked": true,
+ "probe": {
+  "all_checks_pass": true,
+  "capabilities": {
+   "bubblewrap": true,
+   "docker": true,
+   "firecracker": false,
+   "gvisor_runsc": false,
+   "kata_runtime": false,
+   "podman": false,
+   "stronger_isolation_installed": false,
+   "strongest_available": "bubblewrap",
+   "user_namespaces": true
+  },
+  "checks": {
+   "host_secret_unreadable": true,
+   "network_denied": true,
+   "ran_as_root_in_userns": true,
+   "system_read_only": true,
+   "workspace_writable": true
+  },
+  "probe": {
+   "host_secret_read": "BLOCKED:FileNotFoundError",
+   "network": "BLOCKED:OSError",
+   "system_write": "BLOCKED:OSError",
+   "uid": 0,
+   "workspace_write": "OK"
+  },
+  "raw": {
+   "elapsed_ms": 323.71,
+   "exit_code": 0,
+   "ok": true,
+   "stderr": "",
+   "timed_out": false
+  },
+  "schema": "cain2027.e81.sandbox_probe.v1"
+ },
+ "schema": "cain2027.e81.sandbox.v1",
+ "timeout": {
+  "elapsed_ms": 2005.7,
+  "exit_code": -9,
+  "killed_on_timeout": true
+ }
+}

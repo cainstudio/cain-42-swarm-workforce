@@ -1,0 +1,74 @@
+{
+ "schema": "cain2027.e81.research_log.v1",
+ "retrieved_utc": "2026-11-16T11:20:00Z",
+ "method": "targeted web search for primary sources; no dataset was downloaded and no paid service was used",
+ "sources": [
+  {
+   "name": "MCP specification, revision 2025-11-25 (current)",
+   "url": "https://modelcontextprotocol.io/specification/2025-11-25",
+   "used_for": "tool boundary vocabulary; E81 gates every tool call in the reference path",
+   "not_claimed": "no production MCPGate proxy integration was added in E81"
+  },
+  {
+   "name": "LongMemEval (arXiv 2410.10813, ICLR 2025)",
+   "url": "https://arxiv.org/abs/2410.10813",
+   "used_for": "memory benchmark design: extraction, multi-session, temporal, knowledge update, abstention",
+   "not_claimed": "not run; dataset absent, G18 BLOCKED"
+  },
+  {
+   "name": "LoCoMo (arXiv 2402.17753, ACL 2024)",
+   "url": "https://arxiv.org/abs/2402.17753",
+   "used_for": "long-conversation memory evaluation concepts",
+   "not_claimed": "not run; dataset absent"
+  },
+  {
+   "name": "MemoryAgentBench (arXiv 2507.05257, 2025)",
+   "url": "https://arxiv.org/abs/2507.05257",
+   "used_for": "incremental multi-turn memory competencies",
+   "not_claimed": "not run; dataset absent"
+  },
+  {
+   "name": "Castro & Liskov, Practical Byzantine Fault Tolerance (OSDI 1999)",
+   "url": "https://doi.org/10.1145/296806.296824",
+   "used_for": "quorum context inherited from CAIN-42",
+   "not_claimed": "E81 did not modify or re-test the PBFT cluster"
+  },
+  {
+   "name": "RFC 6962 Certificate Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc6962",
+   "used_for": "domain-separated Merkle tree over evidence files",
+   "not_claimed": "no public log, no inclusion proof API"
+  },
+  {
+   "name": "RFC 8785 JSON Canonicalization Scheme",
+   "url": "https://www.rfc-editor.org/rfc/rfc8785",
+   "used_for": "deterministic signature input",
+   "not_claimed": "not a full JCS conformance suite"
+  },
+  {
+   "name": "SQLite WAL / synchronous documentation",
+   "url": "https://www.sqlite.org/wal.html",
+   "used_for": "durable mission state and transactions",
+   "not_claimed": "single-host SQLite only; no PostgreSQL in E81"
+  },
+  {
+   "name": "bubblewrap",
+   "url": "https://github.com/containers/bubblewrap",
+   "used_for": "namespace sandbox with no network and read-only binds",
+   "not_claimed": "not a VM boundary"
+  },
+  {
+   "name": "gVisor / Kata Containers / Firecracker",
+   "url": "https://gvisor.dev/ ; https://katacontainers.io/ ; https://firecracker-microvm.github.io/",
+   "used_for": "stronger isolation comparison",
+   "not_claimed": "none installed; probed and reported absent"
+  }
+ ],
+ "search_queries": [
+  "LongMemEval benchmark long-term memory LLM agents arXiv 2410.10813",
+  "MemoryAgentBench evaluating memory in LLM agents 2025 benchmark",
+  "LoCoMo evaluating very long-term conversational memory arXiv 2402.17753",
+  "Model Context Protocol specification latest revision 2025-11-25"
+ ],
+ "honesty": "search results were used to confirm identifiers and current revisions; they are not evidence that CAIN implements the cited work"
+}

@@ -1,0 +1,55 @@
+{
+ "evidence_class": "LOCAL",
+ "install": {
+  "error": "",
+  "installed": true
+ },
+ "mission": {
+  "by_state": {
+   "DONE": 9
+  },
+  "checkpoints": {
+   "chain_ok": true,
+   "checkpoints": 0,
+   "head": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mission_id": "M-crosshost-1"
+  },
+  "duplicate_effects": 0,
+  "effects": 9,
+  "id": "M-crosshost-1",
+  "tasks": 9
+ },
+ "not_independent": "same administrative domain; not an independent witness",
+ "phase1": {
+  "committed": 8,
+  "host": null,
+  "host_id": "439fc2dcdf5d69fa",
+  "remote_rows": 8,
+  "returncode": 0,
+  "sent": 8,
+  "stderr": "",
+  "value_mismatches": 0
+ },
+ "phase2": {
+  "connection_killed": true,
+  "duplicate_suppressed": true,
+  "effects_for_lost_task": 1,
+  "leases_recovered": 1,
+  "no_duplicate_effect": true,
+  "retry_status": "DUPLICATE_SUPPRESSED"
+ },
+ "probe": {
+  "error": "",
+  "reachable": true,
+  "replica": "root@45.76.169.191",
+  "stdout": [
+   "vultr",
+   "2",
+   "Python 3.14.4"
+  ]
+ },
+ "replica": "root@45.76.169.191",
+ "schema": "cain2027.e81.cross_host.v1",
+ "status": "PASS",
+ "utc": 1794826136.32215
+}

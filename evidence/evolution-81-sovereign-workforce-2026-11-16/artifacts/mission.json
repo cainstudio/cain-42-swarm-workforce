@@ -1,0 +1,510 @@
+{
+ "budget": {
+  "cost_usd": 0.0,
+  "entries": 6,
+  "max_cost_usd": 0.0,
+  "max_retries": 3,
+  "max_tokens": null,
+  "name": "mission-ref",
+  "remaining": 1994,
+  "spent": 6,
+  "tokens": 218,
+  "units": 2000
+ },
+ "checkpoints": {
+  "chain_ok": true,
+  "checkpoints": 1,
+  "head": "e9c4e4ed40b78f230c94598e87429331366385741afa7427fb101a8954fc30cc",
+  "mission_id": "M-reference-1"
+ },
+ "effects": [
+  {
+   "fencing": 1,
+   "idem": "M-reference-1:t01-mathematics",
+   "task_id": "t01-mathematics",
+   "utc": 1794824814.876332,
+   "value": "{\"agent\": \"sp-mathematics-analyst\", \"answer\": \"571\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is 47 times 13?\"}",
+   "worker": "mission-worker"
+  },
+  {
+   "fencing": 2,
+   "idem": "M-reference-1:t02-software_engineering",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824815.901285,
+   "value": "{\"agent\": \"sp-software_engineering-analyst\", \"answer\": \"3\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"In Python what does 7 // 2 give?\"}",
+   "worker": "mission-worker"
+  },
+  {
+   "fencing": 3,
+   "idem": "M-reference-1:t03-statistical_analysis",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824816.74938,
+   "value": "{\"agent\": \"sp-statistical_analysis-analyst\", \"answer\": \"5\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the mean of 4, 8, 6?\"}",
+   "worker": "mission-worker"
+  },
+  {
+   "fencing": 4,
+   "idem": "M-reference-1:t04-cybersecurity",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824818.422733,
+   "value": "{\"agent\": \"sp-cybersecurity-analyst\", \"answer\": \"No.\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"A claim says 3 + 3 = 7. Is that correct? Reply yes or no.\"}",
+   "worker": "mission-worker"
+  },
+  {
+   "fencing": 5,
+   "idem": "M-reference-1:t05-data_science",
+   "task_id": "t05-data_science",
+   "utc": 1794824819.491711,
+   "value": "{\"agent\": \"sp-data_science-analyst\", \"answer\": \"6\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the median of 3, 9, 9?\"}",
+   "worker": "mission-worker"
+  },
+  {
+   "fencing": 6,
+   "idem": "M-reference-1:t06-technical_writing",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824820.579748,
+   "value": "{\"agent\": \"sp-technical_writing-analyst\", \"answer\": \"12\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"How many words are in: govern every action with evidence?\"}",
+   "worker": "mission-worker"
+  }
+ ],
+ "events": [
+  {
+   "agent_id": "",
+   "detail": "Prove the workforce: compute verified answers across disciplines",
+   "event": "MISSION_CREATED",
+   "mission_id": "M-reference-1",
+   "seq": 1,
+   "state": "CREATED",
+   "task_id": "",
+   "utc": 1794824792.60725,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "CREATED->AUTHORIZED:operator authorization",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 2,
+   "state": "AUTHORIZED",
+   "task_id": "",
+   "utc": 1794824792.61451,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "AUTHORIZED->PLANNING:plan requested",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 3,
+   "state": "PLANNING",
+   "task_id": "",
+   "utc": 1794824792.616445,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-mathematics-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 4,
+   "state": "PENDING",
+   "task_id": "t01-mathematics",
+   "utc": 1794824792.620183,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-software_engineering-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 5,
+   "state": "PENDING",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824792.621821,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-statistical_analysis-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 6,
+   "state": "PENDING",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824792.624828,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-cybersecurity-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 7,
+   "state": "PENDING",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824792.626621,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-data_science-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 8,
+   "state": "PENDING",
+   "task_id": "t05-data_science",
+   "utc": 1794824792.628241,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-technical_writing-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 9,
+   "state": "PENDING",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824792.630621,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "PLANNING->RUNNING:plan dispatched",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 10,
+   "state": "RUNNING",
+   "task_id": "",
+   "utc": 1794824792.632289,
+   "worker": ""
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=1",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 11,
+   "state": "LEASED",
+   "task_id": "t01-mathematics",
+   "utc": 1794824792.636442,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=1",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 12,
+   "state": "DONE",
+   "task_id": "t01-mathematics",
+   "utc": 1794824814.876414,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=2",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 13,
+   "state": "LEASED",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824814.879084,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=2",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 14,
+   "state": "DONE",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824815.901334,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=3",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 15,
+   "state": "LEASED",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824815.902994,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=3",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 16,
+   "state": "DONE",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824816.749422,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=4",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 17,
+   "state": "LEASED",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824816.752033,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=4",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 18,
+   "state": "DONE",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824818.422779,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=5",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 19,
+   "state": "LEASED",
+   "task_id": "t05-data_science",
+   "utc": 1794824818.426432,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=5",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 20,
+   "state": "DONE",
+   "task_id": "t05-data_science",
+   "utc": 1794824819.491761,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=6",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 21,
+   "state": "LEASED",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824819.494317,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=6",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 22,
+   "state": "DONE",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824820.57979,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "RUNNING->VERIFYING:verification requested",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 23,
+   "state": "VERIFYING",
+   "task_id": "",
+   "utc": 1794824820.732982,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "VERIFYING->COMPLETED_WITH_UNVERIFIED_ITEMS:1/6 verified",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 24,
+   "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+   "task_id": "",
+   "utc": 1794824820.736186,
+   "worker": ""
+  },
+  {
+   "agent_id": "",
+   "detail": "seq=0",
+   "event": "CHECKPOINT",
+   "mission_id": "M-reference-1",
+   "seq": 25,
+   "state": "",
+   "task_id": "",
+   "utc": 1794824820.739063,
+   "worker": ""
+  }
+ ],
+ "evidence_class": "LOCAL",
+ "metrics": {
+  "by_state": {
+   "DONE": 6
+  },
+  "checkpoints": {
+   "chain_ok": true,
+   "checkpoints": 1,
+   "head": "e9c4e4ed40b78f230c94598e87429331366385741afa7427fb101a8954fc30cc",
+   "mission_id": "M-reference-1"
+  },
+  "dead_letters": 0,
+  "duplicate_effects": 0,
+  "effects": 6,
+  "events": 25,
+  "mission_id": "M-reference-1",
+  "tasks": 6,
+  "unique_effects": 6
+ },
+ "mission": {
+  "created_utc": 1794824792.607175,
+  "deadline_utc": null,
+  "fencing": 0,
+  "id": "M-reference-1",
+  "lineage_root": "M-reference-1",
+  "objective": "Prove the workforce: compute verified answers across disciplines",
+  "owner": null,
+  "parent_mission": null,
+  "plan_version": 1,
+  "profile": {},
+  "reason": "1/6 verified",
+  "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+  "tenant": "tenant-e81",
+  "terminal": true,
+  "updated_utc": 1794824820.736132
+ },
+ "mission_id": "M-reference-1",
+ "schema": "cain2027.e81.mission.v1",
+ "tasks": [
+  {
+   "agent_id": "sp-mathematics-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 1,
+   "id": "t01-mathematics",
+   "idem": "M-reference-1:t01-mathematics",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-mathematics-analyst\", \"answer\": \"571\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is 47 times 13?\"}",
+   "state": "DONE"
+  },
+  {
+   "agent_id": "sp-software_engineering-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 2,
+   "id": "t02-software_engineering",
+   "idem": "M-reference-1:t02-software_engineering",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-software_engineering-analyst\", \"answer\": \"3\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"In Python what does 7 // 2 give?\"}",
+   "state": "DONE"
+  },
+  {
+   "agent_id": "sp-statistical_analysis-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 3,
+   "id": "t03-statistical_analysis",
+   "idem": "M-reference-1:t03-statistical_analysis",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-statistical_analysis-analyst\", \"answer\": \"5\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the mean of 4, 8, 6?\"}",
+   "state": "DONE"
+  },
+  {
+   "agent_id": "sp-cybersecurity-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 4,
+   "id": "t04-cybersecurity",
+   "idem": "M-reference-1:t04-cybersecurity",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-cybersecurity-analyst\", \"answer\": \"No.\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"A claim says 3 + 3 = 7. Is that correct? Reply yes or no.\"}",
+   "state": "DONE"
+  },
+  {
+   "agent_id": "sp-data_science-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 5,
+   "id": "t05-data_science",
+   "idem": "M-reference-1:t05-data_science",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-data_science-analyst\", \"answer\": \"6\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"What is the median of 3, 9, 9?\"}",
+   "state": "DONE"
+  },
+  {
+   "agent_id": "sp-technical_writing-analyst",
+   "attempts": 1,
+   "error": null,
+   "fencing": 6,
+   "id": "t06-technical_writing",
+   "idem": "M-reference-1:t06-technical_writing",
+   "kind": "analyze",
+   "owner": "mission-worker",
+   "result": "{\"agent\": \"sp-technical_writing-analyst\", \"answer\": \"12\", \"model\": \"qwen2.5-0.5b-instruct\", \"question\": \"How many words are in: govern every action with evidence?\"}",
+   "state": "DONE"
+  }
+ ],
+ "utc": 1794824820.741759,
+ "verdict": {
+  "mission_id": "M-reference-1",
+  "results": [
+   {
+    "answer": "571",
+    "expected": "611",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t01-mathematics",
+    "verified": false
+   },
+   {
+    "answer": "3",
+    "expected": "3",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t02-software_engineering",
+    "verified": true
+   },
+   {
+    "answer": "5",
+    "expected": "6",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t03-statistical_analysis",
+    "verified": false
+   },
+   {
+    "answer": "No.",
+    "expected": "no",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t04-cybersecurity",
+    "verified": false
+   },
+   {
+    "answer": "6",
+    "expected": "9",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t05-data_science",
+    "verified": false
+   },
+   {
+    "answer": "12",
+    "expected": "5",
+    "method": "independent exact-match grader (deterministic)",
+    "task_id": "t06-technical_writing",
+    "verified": false
+   }
+  ],
+  "unverified": 5,
+  "verdict": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+  "verified": 1
+ }
+}

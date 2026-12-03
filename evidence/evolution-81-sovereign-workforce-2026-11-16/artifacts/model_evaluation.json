@@ -1,0 +1,296 @@
+{
+ "blocked": [
+  {
+   "calls": 0,
+   "model": "openai-frontier",
+   "provider": "openai",
+   "reason": "NO_CREDENTIAL"
+  },
+  {
+   "calls": 0,
+   "model": "anthropic-frontier",
+   "provider": "anthropic",
+   "reason": "NO_CREDENTIAL"
+  },
+  {
+   "calls": 0,
+   "model": "gemini-frontier",
+   "provider": "google",
+   "reason": "NO_CREDENTIAL"
+  },
+  {
+   "calls": 0,
+   "model": "deepseek-reasoner",
+   "provider": "deepseek",
+   "reason": "NO_CREDENTIAL"
+  }
+ ],
+ "models": [
+  {
+   "accuracy": 0.5,
+   "answers": [
+    {
+     "correct": false,
+     "expected": "611",
+     "got": "571",
+     "q": "What is 47 times 13?"
+    },
+    {
+     "correct": true,
+     "expected": "tokyo",
+     "got": "Tokyo",
+     "q": "What is the capital of Japan?"
+    },
+    {
+     "correct": false,
+     "expected": "8",
+     "got": "4",
+     "q": "How many letters are in the word evidence?"
+    },
+    {
+     "correct": true,
+     "expected": "50",
+     "got": "50",
+     "q": "What is 20 percent of 250?"
+    },
+    {
+     "correct": true,
+     "expected": "3",
+     "got": "3",
+     "q": "In Python what does 7 // 2 give?"
+    },
+    {
+     "correct": true,
+     "expected": "tuesday",
+     "got": "Tuesday",
+     "q": "If today is Monday, what is tomorrow?"
+    },
+    {
+     "correct": false,
+     "expected": "6",
+     "got": "5",
+     "q": "What is the mean of 4, 8, 6?"
+    },
+    {
+     "correct": false,
+     "expected": "1,2,7,9",
+     "got": "1, 2, 7, 9",
+     "q": "Sort ascending: 9, 2, 7, 1."
+    },
+    {
+     "correct": true,
+     "expected": "3000",
+     "got": "3 km = 3000 m",
+     "q": "Convert 3 km to metres."
+    },
+    {
+     "correct": false,
+     "expected": "yes",
+     "got": "Yes.",
+     "q": "Is 21 divisible by 3? Reply yes or no."
+    },
+    {
+     "correct": false,
+     "expected": "niac",
+     "got": "aninC",
+     "q": "Reverse the string cain."
+    },
+    {
+     "correct": true,
+     "expected": "27",
+     "got": "27",
+     "q": "What is the largest of 14, 9, 27, 5?"
+    }
+   ],
+   "correct": 6,
+   "cost_usd": 0.0,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "family": "qwen",
+   "mean_latency_ms": 1596.46,
+   "model": "qwen2.5-0.5b-instruct",
+   "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n": 12,
+   "parameter_class": "0.5B",
+   "tokens": 505
+  },
+  {
+   "accuracy": 0.3333,
+   "answers": [
+    {
+     "correct": false,
+     "expected": "611",
+     "got": "The product of 47 and 13 is 611.",
+     "q": "What is 47 times 13?"
+    },
+    {
+     "correct": true,
+     "expected": "tokyo",
+     "got": "Tokyo",
+     "q": "What is the capital of Japan?"
+    },
+    {
+     "correct": false,
+     "expected": "8",
+     "got": "The word \"evidence\" has 7 letters.",
+     "q": "How many letters are in the word evidence?"
+    },
+    {
+     "correct": false,
+     "expected": "50",
+     "got": "To calculate 20 percent of 250, you can multiply 250 by 0.20",
+     "q": "What is 20 percent of 250?"
+    },
+    {
+     "correct": true,
+     "expected": "3",
+     "got": "The expression `7 // 2` in Python will give a result of `3`.",
+     "q": "In Python what does 7 // 2 give?"
+    },
+    {
+     "correct": false,
+     "expected": "tuesday",
+     "got": "Tomorrow will be Tuesday.",
+     "q": "If today is Monday, what is tomorrow?"
+    },
+    {
+     "correct": true,
+     "expected": "6",
+     "got": "The mean (average) of 4, 8, and 6 is calculated by adding th",
+     "q": "What is the mean of 4, 8, 6?"
+    },
+    {
+     "correct": false,
+     "expected": "1,2,7,9",
+     "got": "The sorted list in ascending order is: 1, 2, 7, 9.",
+     "q": "Sort ascending: 9, 2, 7, 1."
+    },
+    {
+     "correct": false,
+     "expected": "3000",
+     "got": "To convert kilometers (km) to meters (m), you multiply by 10",
+     "q": "Convert 3 km to metres."
+    },
+    {
+     "correct": false,
+     "expected": "yes",
+     "got": "Yes.",
+     "q": "Is 21 divisible by 3? Reply yes or no."
+    },
+    {
+     "correct": false,
+     "expected": "niac",
+     "got": "inic",
+     "q": "Reverse the string cain."
+    },
+    {
+     "correct": true,
+     "expected": "27",
+     "got": "The largest number among 14, 9, 27, and 5 is 27.",
+     "q": "What is the largest of 14, 9, 27, 5?"
+    }
+   ],
+   "correct": 4,
+   "cost_usd": 0.0,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "family": "qwen",
+   "mean_latency_ms": 7502.31,
+   "model": "qwen2.5-1.5b-instruct",
+   "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n": 12,
+   "parameter_class": "1.5B",
+   "tokens": 757
+  },
+  {
+   "accuracy": 0.0,
+   "answers": [
+    {
+     "correct": false,
+     "expected": "611",
+     "got": "To find 47 times 13, we need to multiply 47 by 13. \n\n47 * 13",
+     "q": "What is 47 times 13?"
+    },
+    {
+     "correct": false,
+     "expected": "tokyo",
+     "got": "The capital of Japan is Tokyo.",
+     "q": "What is the capital of Japan?"
+    },
+    {
+     "correct": false,
+     "expected": "8",
+     "got": "The word \"evidence\" contains 12 letters.",
+     "q": "How many letters are in the word evidence?"
+    },
+    {
+     "correct": false,
+     "expected": "50",
+     "got": "To find 20 percent of 250, we need to convert 20 percent to ",
+     "q": "What is 20 percent of 250?"
+    },
+    {
+     "correct": false,
+     "expected": "3",
+     "got": "In Python, `7 // 2` returns the quotient of the division of ",
+     "q": "In Python what does 7 // 2 give?"
+    },
+    {
+     "correct": false,
+     "expected": "tuesday",
+     "got": "If today is Monday, then tomorrow is the following day.",
+     "q": "If today is Monday, what is tomorrow?"
+    },
+    {
+     "correct": false,
+     "expected": "6",
+     "got": "To find the mean, we need to add up all the numbers and divi",
+     "q": "What is the mean of 4, 8, 6?"
+    },
+    {
+     "correct": false,
+     "expected": "1,2,7,9",
+     "got": "The correct order of the numbers in the list is: 2, 7, 1.",
+     "q": "Sort ascending: 9, 2, 7, 1."
+    },
+    {
+     "correct": false,
+     "expected": "3000",
+     "got": "3 km is equal to 3 * 1.609344 = 5.404724 meters.",
+     "q": "Convert 3 km to metres."
+    },
+    {
+     "correct": false,
+     "expected": "yes",
+     "got": "Yes.",
+     "q": "Is 21 divisible by 3? Reply yes or no."
+    },
+    {
+     "correct": false,
+     "expected": "niac",
+     "got": "The string \"cain\" is a palindrome.",
+     "q": "Reverse the string cain."
+    },
+    {
+     "correct": false,
+     "expected": "27",
+     "got": "To find the largest of the given numbers, we need to conside",
+     "q": "What is the largest of 14, 9, 27, 5?"
+    }
+   ],
+   "correct": 0,
+   "cost_usd": 0.0,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "family": "smollm2",
+   "mean_latency_ms": 1439.69,
+   "model": "smollm2-135m-instruct",
+   "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+   "n": 12,
+   "parameter_class": "135M",
+   "tokens": 783
+  }
+ ],
+ "real_local_calls": 36,
+ "real_remote_calls": 0,
+ "schema": "cain2027.e81.model_evaluation.v1",
+ "task_set_sha256": "92dde4db83ebebc635b2e96e6fd470b087b6b4b9bb1b937e06c0e079bfaf0024",
+ "utc": 1794824100.538431
+}

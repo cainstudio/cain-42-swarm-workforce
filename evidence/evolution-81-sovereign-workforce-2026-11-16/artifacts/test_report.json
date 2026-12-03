@@ -1,0 +1,31 @@
+{
+ "schema": "cain2027.e81.test_report.v1",
+ "utc": "2026-11-16T13:30:00Z",
+ "command": "pytest tests/test_e81_*.py tests/test_cain2027_e80.py -q",
+ "collected": 90,
+ "passed": 90,
+ "failed": 0,
+ "skipped": 0,
+ "breakdown": {
+  "tests/test_e81_core.py": 15,
+  "tests/test_e81_durable.py": 11,
+  "tests/test_e81_evaluation.py": 5,
+  "tests/test_e81_evidence.py": 9,
+  "tests/test_e81_lab.py": 1,
+  "tests/test_e81_memory.py": 9,
+  "tests/test_e81_models.py": 7,
+  "tests/test_e81_platform.py": 3,
+  "tests/test_cain2027_e80.py": 30
+ },
+ "note": "the lab test executes 60 real adversarial scenarios against the E81 code in isolation",
+ "environment": {
+  "python": "3.14.4",
+  "pytest": "9.0.2",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.18.0",
+  "cryptography": "50.0.2",
+  "bubblewrap": true,
+  "host_vcpu": 8,
+  "host_ram_gb": 30
+ }
+}

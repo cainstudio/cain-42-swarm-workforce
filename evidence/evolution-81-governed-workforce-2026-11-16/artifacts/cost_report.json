@@ -1,0 +1,18 @@
+{
+ "host_cost_usd_estimate": 0.557705,
+ "host_rate_usd_per_hour_estimate": 0.36,
+ "inference_wall_seconds": 5577.05,
+ "input_tokens": 70743,
+ "model_cost_usd": 0.0,
+ "models": [
+  "qwen2.5-0.5b-instruct",
+  "qwen2.5-1.5b-instruct",
+  "smollm2-135m-instruct"
+ ],
+ "note": "host cost is estimated from summed inference latency at a published VPS rate; it is not a bill",
+ "output_tokens": 15818,
+ "provider_billing": "none (local CPU weights, no paid API)",
+ "real_local_model_calls": 1156,
+ "real_remote_model_calls": 0,
+ "schema": "cain2027.e81.cost_report.v1"
+}

@@ -1,0 +1,9 @@
+{
+ "identical_to_main_run": true,
+ "main_sha256": "a9fa4054afa4ce9e9a30b6b91d5fbbc37499154aa22a29e8590accac9c0972bd",
+ "note": "deterministic greedy decoding at temperature 0; a separate process re-ran the baseline arm",
+ "replication_sha256": "a9fa4054afa4ce9e9a30b6b91d5fbbc37499154aa22a29e8590accac9c0972bd",
+ "rows": 24,
+ "schema": "cain2027.e81.replication.v1",
+ "utc": 1794830204.210809
+}

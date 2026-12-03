@@ -1,0 +1,97 @@
+{
+ "authorization": {
+  "not_authorized": [
+   ">1000 concurrent OS processes",
+   "paid remote inference",
+   "production deployment",
+   "multi-day campaign without a separate review"
+  ],
+  "stages_1_6": "authorized in this isolated session: 10..1000 real OS workers on one host",
+  "stages_7_8": "authorized as logical-identity + bounded-concurrency measurement only"
+ },
+ "created_utc": 1794833159.896232,
+ "faults": {
+  "global_cost_cap_usd": 0.0,
+  "max_concurrency": 64,
+  "rate_per_sec": 4.0,
+  "shutdown_on": [
+   "budget exhausted",
+   "RSS quota",
+   "hard wall cap",
+   "non-zero failure rate"
+  ],
+  "wall_cap_s": 600
+ },
+ "forecast": [
+  {
+   "cost_usd": 0.0,
+   "logical_agents": 100,
+   "model_calls": 400,
+   "model_calls_per_hour": 5142,
+   "recommended_concurrency": 12,
+   "serial_seconds": 280.0,
+   "stage": 100,
+   "tasks": 400,
+   "tokens": 48000,
+   "with_concurrency_seconds": 35.0
+  },
+  {
+   "cost_usd": 0.0,
+   "logical_agents": 500,
+   "model_calls": 2000,
+   "model_calls_per_hour": 5142,
+   "recommended_concurrency": 62,
+   "serial_seconds": 1400.0,
+   "stage": 500,
+   "tasks": 2000,
+   "tokens": 240000,
+   "with_concurrency_seconds": 175.0
+  },
+  {
+   "cost_usd": 0.0,
+   "logical_agents": 1000,
+   "model_calls": 4000,
+   "model_calls_per_hour": 5142,
+   "recommended_concurrency": 64,
+   "serial_seconds": 2800.0,
+   "stage": 1000,
+   "tasks": 4000,
+   "tokens": 480000,
+   "with_concurrency_seconds": 350.0
+  },
+  {
+   "cost_usd": 0.0,
+   "logical_agents": 5000,
+   "model_calls": 20000,
+   "model_calls_per_hour": 5142,
+   "recommended_concurrency": 64,
+   "serial_seconds": 14000.0,
+   "stage": 5000,
+   "tasks": 20000,
+   "tokens": 2400000,
+   "with_concurrency_seconds": 1750.0
+  },
+  {
+   "cost_usd": 0.0,
+   "logical_agents": 10000,
+   "model_calls": 40000,
+   "model_calls_per_hour": 5142,
+   "recommended_concurrency": 64,
+   "serial_seconds": 28000.0,
+   "stage": 10000,
+   "tasks": 40000,
+   "tokens": 4800000,
+   "with_concurrency_seconds": 3500.0
+  }
+ ],
+ "host": {
+  "ram_mb": 31061,
+  "vcpu": 8
+ },
+ "model": {
+  "cost_per_mtok": 0.0,
+  "execution_class": "REAL_LOCAL_MODEL",
+  "key": "qwen2.5-0.5b-instruct"
+ },
+ "schema": "cain2027.e81.capacity_plan.v1"
+}

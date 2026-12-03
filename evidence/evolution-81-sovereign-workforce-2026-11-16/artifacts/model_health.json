@@ -1,0 +1,59 @@
+{
+ "blocked": 4,
+ "healthy": 3,
+ "models": [
+  {
+   "blocker": null,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "key": "qwen2.5-0.5b-instruct",
+   "provider": "self_hosted_hf",
+   "status": "HEALTHY"
+  },
+  {
+   "blocker": null,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "key": "qwen2.5-1.5b-instruct",
+   "provider": "self_hosted_hf",
+   "status": "HEALTHY"
+  },
+  {
+   "blocker": null,
+   "execution_class": "REAL_LOCAL_MODEL",
+   "key": "smollm2-135m-instruct",
+   "provider": "self_hosted_hf",
+   "status": "HEALTHY"
+  },
+  {
+   "blocker": "NO_CREDENTIAL",
+   "execution_class": "REAL_REMOTE_MODEL",
+   "key": "openai-frontier",
+   "provider": "openai",
+   "status": "BLOCKED"
+  },
+  {
+   "blocker": "NO_CREDENTIAL",
+   "execution_class": "REAL_REMOTE_MODEL",
+   "key": "anthropic-frontier",
+   "provider": "anthropic",
+   "status": "BLOCKED"
+  },
+  {
+   "blocker": "NO_CREDENTIAL",
+   "execution_class": "REAL_REMOTE_MODEL",
+   "key": "gemini-frontier",
+   "provider": "google",
+   "status": "BLOCKED"
+  },
+  {
+   "blocker": "NO_CREDENTIAL",
+   "execution_class": "REAL_REMOTE_MODEL",
+   "key": "deepseek-reasoner",
+   "provider": "deepseek",
+   "status": "BLOCKED"
+  }
+ ],
+ "real_local_available": 3,
+ "real_remote_available": 0,
+ "schema": "cain2027.e81.model_health.v1",
+ "utc": 1794822890.452076
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "hash": "e9c4e4ed40b78f230c94598e87429331366385741afa7427fb101a8954fc30cc",
+  "mission_id": "M-reference-1",
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "seq": 0,
+  "state": {
+   "at": 1794824820.738843,
+   "effects": 6,
+   "plan_version": 1,
+   "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+   "tasks": {
+    "DONE": 6
+   }
+  },
+  "utc": 1794824820.73892
+ }
+]

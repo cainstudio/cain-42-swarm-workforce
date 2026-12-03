@@ -1,0 +1,287 @@
+{
+ "acceptance_note": "LOCAL evidence; not independently verified",
+ "gate_audit_chain_ok": true,
+ "gate_audit_events": 12,
+ "limits": [
+  "self-generated signing key",
+  "no transparency log",
+  "no third-party audit"
+ ],
+ "store_events": [
+  {
+   "agent_id": "",
+   "detail": "Prove the workforce: compute verified answers across disciplines",
+   "event": "MISSION_CREATED",
+   "mission_id": "M-reference-1",
+   "seq": 1,
+   "state": "CREATED",
+   "task_id": "",
+   "utc": 1794824792.60725,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "CREATED->AUTHORIZED:operator authorization",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 2,
+   "state": "AUTHORIZED",
+   "task_id": "",
+   "utc": 1794824792.61451,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "AUTHORIZED->PLANNING:plan requested",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 3,
+   "state": "PLANNING",
+   "task_id": "",
+   "utc": 1794824792.616445,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-mathematics-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 4,
+   "state": "PENDING",
+   "task_id": "t01-mathematics",
+   "utc": 1794824792.620183,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-software_engineering-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 5,
+   "state": "PENDING",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824792.621821,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-statistical_analysis-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 6,
+   "state": "PENDING",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824792.624828,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-cybersecurity-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 7,
+   "state": "PENDING",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824792.626621,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-data_science-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 8,
+   "state": "PENDING",
+   "task_id": "t05-data_science",
+   "utc": 1794824792.628241,
+   "worker": ""
+  },
+  {
+   "agent_id": "sp-technical_writing-analyst",
+   "detail": "analyze",
+   "event": "TASK_ADDED",
+   "mission_id": "M-reference-1",
+   "seq": 9,
+   "state": "PENDING",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824792.630621,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "PLANNING->RUNNING:plan dispatched",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 10,
+   "state": "RUNNING",
+   "task_id": "",
+   "utc": 1794824792.632289,
+   "worker": ""
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=1",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 11,
+   "state": "LEASED",
+   "task_id": "t01-mathematics",
+   "utc": 1794824792.636442,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=1",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 12,
+   "state": "DONE",
+   "task_id": "t01-mathematics",
+   "utc": 1794824814.876414,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=2",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 13,
+   "state": "LEASED",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824814.879084,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=2",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 14,
+   "state": "DONE",
+   "task_id": "t02-software_engineering",
+   "utc": 1794824815.901334,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=3",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 15,
+   "state": "LEASED",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824815.902994,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=3",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 16,
+   "state": "DONE",
+   "task_id": "t03-statistical_analysis",
+   "utc": 1794824816.749422,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=4",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 17,
+   "state": "LEASED",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824816.752033,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=4",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 18,
+   "state": "DONE",
+   "task_id": "t04-cybersecurity",
+   "utc": 1794824818.422779,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=5",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 19,
+   "state": "LEASED",
+   "task_id": "t05-data_science",
+   "utc": 1794824818.426432,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=5",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 20,
+   "state": "DONE",
+   "task_id": "t05-data_science",
+   "utc": 1794824819.491761,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=6",
+   "event": "CLAIM",
+   "mission_id": "M-reference-1",
+   "seq": 21,
+   "state": "LEASED",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824819.494317,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "",
+   "detail": "fence=6",
+   "event": "COMMIT",
+   "mission_id": "M-reference-1",
+   "seq": 22,
+   "state": "DONE",
+   "task_id": "t06-technical_writing",
+   "utc": 1794824820.57979,
+   "worker": "mission-worker"
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "RUNNING->VERIFYING:verification requested",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 23,
+   "state": "VERIFYING",
+   "task_id": "",
+   "utc": 1794824820.732982,
+   "worker": ""
+  },
+  {
+   "agent_id": "orchestrator",
+   "detail": "VERIFYING->COMPLETED_WITH_UNVERIFIED_ITEMS:1/6 verified",
+   "event": "STATE",
+   "mission_id": "M-reference-1",
+   "seq": 24,
+   "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+   "task_id": "",
+   "utc": 1794824820.736186,
+   "worker": ""
+  },
+  {
+   "agent_id": "",
+   "detail": "seq=0",
+   "event": "CHECKPOINT",
+   "mission_id": "M-reference-1",
+   "seq": 25,
+   "state": "",
+   "task_id": "",
+   "utc": 1794824820.739063,
+   "worker": ""
+  }
+ ]
+}

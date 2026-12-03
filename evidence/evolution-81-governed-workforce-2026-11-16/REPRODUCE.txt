@@ -1,0 +1,14 @@
+CAIN-42 Evolution 81 evidence
+
+1. Download CAIN2027_E81_EVIDENCE_BUNDLE.zip (SHA-256 eff101d4761581cc867d722da56c64abd80bece0346756d9d59a89f298aad795).
+2. unzip it into an empty directory.
+3. python3 -I verify_e81_offline.py bundle       (Python 3 + the 'cryptography' package; imports no CAIN code)
+   Expected: ok true, 18 / 18 checks, merkle_root d744ab90f9e6141c37097a0b8c4863ffe9f56cead46be786557de80724b4faa8
+4. python3 -I verify_independent.py bundle        (second implementation, written by a different session)
+   Expected: ok true, 29 / 29 checks
+5. python3 -I recompute_headlines.py artifacts    (standard library only)
+   Expected: ok true, 17/17 checks, 5 findings (F-01..F-05)
+
+Steps 3 and 4 check the signed reference-mission bundle. Step 5 re-derives the headline numbers from raw rows;
+it does not re-run the models. The gate audit log is forked (finding F-02) and is published as it is.
+Not claimed: no transparency-log entry, no independent witness, no third-party audit.

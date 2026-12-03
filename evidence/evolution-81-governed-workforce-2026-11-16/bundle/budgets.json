@@ -1,0 +1,12 @@
+{
+ "cost_usd": 0.0,
+ "entries": 6,
+ "max_cost_usd": 0.0,
+ "max_retries": 3,
+ "max_tokens": null,
+ "name": "mission-ref",
+ "remaining": 1994,
+ "spent": 6,
+ "tokens": 218,
+ "units": 2000
+}

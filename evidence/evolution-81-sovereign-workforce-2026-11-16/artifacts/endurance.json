@@ -1,0 +1,45 @@
+{
+ "checkpoint_chain_ok": true,
+ "completed_utc": 1794834356.481847,
+ "cycles": 114,
+ "elapsed_s": 3600.0,
+ "evidence_class": "LOCAL",
+ "execution_class": "REAL_LOCAL_MODEL",
+ "failures": 0,
+ "metrics": {
+  "by_state": {
+   "DONE": 116
+  },
+  "checkpoints": {
+   "chain_ok": true,
+   "checkpoints": 114,
+   "head": "054023524bbc991cdfbbe3561acce5a2347dd51ac99724107ed3c5f5ab0ce06a",
+   "mission_id": "M-endurance-1"
+  },
+  "dead_letters": 0,
+  "duplicate_effects": 0,
+  "effects": 116,
+  "events": 470,
+  "mission_id": "M-endurance-1",
+  "tasks": 116,
+  "unique_effects": 116
+ },
+ "mission_id": "M-endurance-1",
+ "model_calls": 114,
+ "not_run": [
+  "6 h",
+  "24 h",
+  "72 h",
+  "168 h",
+  "720 h",
+  "1000 h",
+  "multi-thousand hours"
+ ],
+ "note": "elapsed time is real wall clock; the loop is duty-cycled, not CPU-saturated",
+ "recoveries": 2,
+ "schema": "cain2027.e81.endurance.v1",
+ "started_utc": 1794830756.457328,
+ "target_reached": true,
+ "target_s": 3600.0,
+ "tasks_done": 114
+}

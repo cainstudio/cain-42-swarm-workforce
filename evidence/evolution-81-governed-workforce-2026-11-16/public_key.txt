@@ -1,0 +1,7 @@
+Evolution 81 bundle signer
+{
+ "agent_id": "evidence-writer",
+ "key_fingerprint": "152231774fc0d4b5568a90615c281d26",
+ "public_key_b64": "DK99L1QLDSx7VDTmfFkSCBbUwublOGHvEQbUFmAzjqs="
+}
+Self-generated development key. Pin it out of band before trusting a signature made with it.

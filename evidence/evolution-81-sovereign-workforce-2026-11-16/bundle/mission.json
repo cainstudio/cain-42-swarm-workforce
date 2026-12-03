@@ -1,0 +1,17 @@
+{
+ "created_utc": 1794824792.607175,
+ "deadline_utc": null,
+ "fencing": 0,
+ "id": "M-reference-1",
+ "lineage_root": "M-reference-1",
+ "objective": "Prove the workforce: compute verified answers across disciplines",
+ "owner": null,
+ "parent_mission": null,
+ "plan_version": 1,
+ "profile": {},
+ "reason": "1/6 verified",
+ "state": "COMPLETED_WITH_UNVERIFIED_ITEMS",
+ "tenant": "tenant-e81",
+ "terminal": true,
+ "updated_utc": 1794824820.736132
+}

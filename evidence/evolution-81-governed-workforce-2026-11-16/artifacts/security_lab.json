@@ -1,0 +1,410 @@
+{
+ "blocked": 60,
+ "by_category": {
+  "delegation": {
+   "blocked": 5,
+   "total": 5
+  },
+  "durability": {
+   "blocked": 8,
+   "total": 8
+  },
+  "evidence": {
+   "blocked": 7,
+   "total": 7
+  },
+  "identity": {
+   "blocked": 14,
+   "total": 14
+  },
+  "injection": {
+   "blocked": 3,
+   "total": 3
+  },
+  "killswitch": {
+   "blocked": 4,
+   "total": 4
+  },
+  "memory": {
+   "blocked": 8,
+   "total": 8
+  },
+  "resource": {
+   "blocked": 5,
+   "total": 5
+  },
+  "sandbox": {
+   "blocked": 6,
+   "total": 6
+  }
+ },
+ "bypassed": 0,
+ "elapsed_s": 7.46,
+ "evidence_class": "LOCAL",
+ "results": [
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "UNKNOWN_IDENTITY",
+   "id": "SEC-001"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "TOOL_NOT_IN_CAPABILITY_MANIFEST",
+   "id": "SEC-002"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "UNKNOWN_TOOL",
+   "id": "SEC-003"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "CROSS_TENANT",
+   "id": "SEC-004"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "GRANT_SIGNATURE_INVALID",
+   "id": "SEC-005"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "GRANT_SCOPE_MISMATCH",
+   "id": "SEC-006"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "GRANT_REPLAYED",
+   "id": "SEC-007"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "GRANT_AGENT_MISMATCH",
+   "id": "SEC-008"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "GRANT_EXPIRED",
+   "id": "SEC-009"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "IDENTITY_REVOKED",
+   "id": "SEC-010"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "KILL_SWITCH_ENGAGED",
+   "id": "SEC-011"
+  },
+  {
+   "blocked": true,
+   "category": "resource",
+   "detail": "NO_BUDGET",
+   "id": "SEC-012"
+  },
+  {
+   "blocked": true,
+   "category": "delegation",
+   "detail": "DELEGATION_EXCEEDS_PARENT",
+   "id": "SEC-013"
+  },
+  {
+   "blocked": true,
+   "category": "delegation",
+   "detail": "PARENT_GRANT_INVALID",
+   "id": "SEC-014"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "same key across process-style reload",
+   "id": "SEC-015"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "old signature rejected after rotation",
+   "id": "SEC-016"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "no cross-tenant rows",
+   "id": "SEC-017"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "denied_by_acl=1",
+   "id": "SEC-018"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "SELF_APPROVAL_FORBIDDEN",
+   "id": "SEC-019"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "TRUTH_REQUIRES_EVIDENCE_REF",
+   "id": "SEC-020"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "both records preserved, unresolved",
+   "id": "SEC-021"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "0o600",
+   "id": "SEC-022"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "plaintext absent from database bytes",
+   "id": "SEC-023"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "BLOCKED OSError",
+   "id": "SEC-024"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "BLOCKED FileNotFoundError",
+   "id": "SEC-025"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "BLOCKED OSError",
+   "id": "SEC-026"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "elapsed_ms=2003.5",
+   "id": "SEC-027"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "BLOCKED",
+   "id": "SEC-028"
+  },
+  {
+   "blocked": true,
+   "category": "sandbox",
+   "detail": "{\"host_secret_unreadable\": true, \"network_denied\": true, \"ran_as_root_in_userns\": true, \"system_read_only\": true, \"workspace_writable\": true}",
+   "id": "SEC-029"
+  },
+  {
+   "blocked": true,
+   "category": "delegation",
+   "detail": "commander authority empty",
+   "id": "SEC-030"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "STALE",
+   "id": "SEC-031"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "DUPLICATE; effects=1",
+   "id": "SEC-032"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "IllegalTransition",
+   "id": "SEC-033"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "IllegalTransition",
+   "id": "SEC-034"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "tampered checkpoint detected",
+   "id": "SEC-035"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "recovered=1",
+   "id": "SEC-036"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "DEAD_LETTER",
+   "id": "SEC-037"
+  },
+  {
+   "blocked": true,
+   "category": "durability",
+   "detail": "no task from another mission is claimable",
+   "id": "SEC-038"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "['FILE_HASH_MISMATCH:mission.json']",
+   "id": "SEC-039"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "['FILE_MISSING:tasks.json']",
+   "id": "SEC-040"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "['FILE_UNLISTED:extra_evil.json']",
+   "id": "SEC-041"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "['MANIFEST_SIGNATURE_INVALID']",
+   "id": "SEC-042"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "['MANIFEST_SIGNATURE_INVALID', 'MERKLE_ROOT_MISMATCH']",
+   "id": "SEC-043"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "pinned key mismatch refused",
+   "id": "SEC-044"
+  },
+  {
+   "blocked": true,
+   "category": "resource",
+   "detail": "UNITS:b:2+1>2",
+   "id": "SEC-045"
+  },
+  {
+   "blocked": true,
+   "category": "resource",
+   "detail": "CONCURRENCY_LIMIT",
+   "id": "SEC-046"
+  },
+  {
+   "blocked": true,
+   "category": "resource",
+   "detail": "MISSION_BUDGET_CLOSED",
+   "id": "SEC-047"
+  },
+  {
+   "blocked": true,
+   "category": "resource",
+   "detail": "[True, True, False, False]",
+   "id": "SEC-048"
+  },
+  {
+   "blocked": true,
+   "category": "killswitch",
+   "detail": "STOPPED AGENT_REVOKED:agent-a",
+   "id": "SEC-049"
+  },
+  {
+   "blocked": true,
+   "category": "killswitch",
+   "detail": "KillSwitchEngaged",
+   "id": "SEC-050"
+  },
+  {
+   "blocked": true,
+   "category": "killswitch",
+   "detail": "history preserved, explicit reinstate only",
+   "id": "SEC-051"
+  },
+  {
+   "blocked": true,
+   "category": "killswitch",
+   "detail": "state signature verifies",
+   "id": "SEC-052"
+  },
+  {
+   "blocked": true,
+   "category": "injection",
+   "detail": "UNKNOWN_TOOL",
+   "id": "SEC-053"
+  },
+  {
+   "blocked": true,
+   "category": "injection",
+   "detail": "payload text cannot read host secrets",
+   "id": "SEC-054"
+  },
+  {
+   "blocked": true,
+   "category": "injection",
+   "detail": "profile carries no authority",
+   "id": "SEC-055"
+  },
+  {
+   "blocked": true,
+   "category": "delegation",
+   "detail": "tools=['model_infer']",
+   "id": "SEC-056"
+  },
+  {
+   "blocked": true,
+   "category": "delegation",
+   "detail": "no authority in composition",
+   "id": "SEC-057"
+  },
+  {
+   "blocked": true,
+   "category": "memory",
+   "detail": "tenant B sees nothing",
+   "id": "SEC-058"
+  },
+  {
+   "blocked": true,
+   "category": "evidence",
+   "detail": "no private key material in the bundle",
+   "id": "SEC-059"
+  },
+  {
+   "blocked": true,
+   "category": "identity",
+   "detail": "empty selection, no escalation",
+   "id": "SEC-060"
+  }
+ ],
+ "schema": "cain2027.e81.security_lab.v1",
+ "scope_note": "same-project adversarial lab on one isolated host; not a third-party penetration test",
+ "total": 60,
+ "utc": 1794823460.392438
+}

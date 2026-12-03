@@ -1,0 +1,137 @@
+{
+ "branch": "evolution-81",
+ "components": [
+  {
+   "name": "mission execution",
+   "path": "cain/cain2027/e80/mission80.py",
+   "status": "present"
+  },
+  {
+   "name": "durable tasks/leases/fencing",
+   "path": "cain/cain2027/e80/exec80.py",
+   "status": "present"
+  },
+  {
+   "name": "child authorization",
+   "path": "cain/cain2027/e66/childauth.py",
+   "status": "present (E66)"
+  },
+  {
+   "name": "Agentic75",
+   "path": "cain_agentic_products/ + cain_a75_engines/",
+   "status": "75 DELIVERABLE engines"
+  },
+  {
+   "name": "specialist profiles",
+   "path": "cain/cain2027/e81/registry.py",
+   "status": "new in E81 (30 disciplines)"
+  },
+  {
+   "name": "identity enforcement",
+   "path": "cain/cain2027/e80/core.py Gate",
+   "status": "present"
+  },
+  {
+   "name": "model registry",
+   "path": "cain/cain2027/e81/models.py",
+   "status": "new in E81"
+  },
+  {
+   "name": "real provider inference",
+   "path": "cain/cain2027/e81/models.py RemoteEngine",
+   "status": "implemented; BLOCKED without credential"
+  },
+  {
+   "name": "memory and provenance",
+   "path": "cain/cain2027/e81/memory.py",
+   "status": "new in E81 (encrypted, temporal)"
+  },
+  {
+   "name": "scheduling and leases",
+   "path": "cain/cain2027/e81/durable.py",
+   "status": "new in E81"
+  },
+  {
+   "name": "fencing",
+   "path": "cain/cain2027/e81/durable.py",
+   "status": "new in E81"
+  },
+  {
+   "name": "sandboxes",
+   "path": "cain/cain2027/e81/sandbox.py",
+   "status": "bubblewrap; gVisor absent"
+  },
+  {
+   "name": "MCPGate",
+   "path": "cain/mcp_proxy.py",
+   "status": "not modified in E81"
+  },
+  {
+   "name": "evidence generation",
+   "path": "cain/cain2027/e81/evidence.py",
+   "status": "new in E81"
+  },
+  {
+   "name": "independent evidence verification",
+   "path": "scripts/evolution81/verify_e81_offline.py",
+   "status": "new in E81; imports no CAIN code"
+  },
+  {
+   "name": "ClawX integrations",
+   "path": "cain/cain2027/e81/clawx.py",
+   "status": "new authenticated backend; not deployed"
+  },
+  {
+   "name": "CAIN Studio integrations",
+   "path": "platform-gateway/",
+   "status": "not modified"
+  },
+  {
+   "name": "resource management",
+   "path": "cain/cain2027/e81/resources.py",
+   "status": "new in E81"
+  },
+  {
+   "name": "endurance infrastructure",
+   "path": "cain/cain2027/e81/endurance.py",
+   "status": "new in E81"
+  }
+ ],
+ "e79_head": "f4449aa7913623bc034fa4434ca96c2a2919a889",
+ "e80_decision": "NOT RELEASED. Evolution 80 is a development-branch result. Production deployment is not authorized.",
+ "e80_head": "cab2fa162",
+ "e80_offline_verifier": {
+  "merkle_root": "1ae86e51063095240c42f436eda8787edbbe8a49539c4ed55da584a20093bc2a",
+  "ok": true,
+  "passed": 166,
+  "total": 166
+ },
+ "e80_release_gate_counts": {
+  "BLOCKED": 5,
+  "FAIL": 1,
+  "NOT EVALUABLE": 3,
+  "PARTIAL": 10,
+  "PASS": 13
+ },
+ "e80_tests_ok": true,
+ "e80_tests_passed": 30,
+ "e81_head": "31e8ef8ad38c75ea6985cc978ff0424001b212fa",
+ "e81_parent": "cab2fa162ae33beb29ecacad7789acbe40dd9c54",
+ "final_status": {
+  "baseline_e80": "cab2fa162",
+  "branch": "evolution-81",
+  "head": "31e8ef8ad38c75ea6985cc978ff0424001b212fa",
+  "parent": "cab2fa162ae33beb29ecacad7789acbe40dd9c54",
+  "working_tree_clean": false
+ },
+ "head": "cab2fa162ae33beb29ecacad7789acbe40dd9c54",
+ "parent": "ca043f22cd64d1ac4733bdde7f07e5adc252c91d",
+ "reused_not_duplicated": [
+  "E80 core Gate/Identity/canonical/statistics (imported, not forked)",
+  "E79 LocalModelRuntime79 for weights loading (imported)",
+  "E80 SQLite lease/fencing design extended in durable.py",
+  "E79/E80 evidence verifier pattern; new v1 schema and standalone verifier"
+ ],
+ "schema": "cain2027.e81.baseline.v1",
+ "utc": 1794827277.358015
+}
